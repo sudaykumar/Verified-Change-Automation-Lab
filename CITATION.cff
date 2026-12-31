@@ -9,7 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-9651-027X"
 repository-code: "https://github.com/sudaykumar/Verified-Change-Automation-Lab"
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2027-01-01"
 keywords: [network-automation, change-verification, rollback, devops, sre]
 preferred-citation:

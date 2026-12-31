@@ -1,0 +1,57 @@
+{
+  "process": "verified",
+  "seed": 22,
+  "log": {
+    "S1": {
+      "injected": 4,
+      "detected": 4
+    },
+    "S2": {
+      "injected": 7,
+      "detected": 7
+    },
+    "S3": {
+      "injected": 2,
+      "detected": 2
+    },
+    "S4": {
+      "injected": 3,
+      "detected": 3
+    },
+    "S5": {
+      "injected": 14,
+      "detected": 14
+    },
+    "S6": {
+      "injected": 2,
+      "detected": 2
+    }
+  },
+  "outcomes": {
+    "MISMATCH": 13,
+    "VERIFIED_SUCCESS": 162,
+    "HALTED": 16,
+    "VERIFIED_ROLLBACK": 6,
+    "UNVERIFIED_ROLLBACK": 3
+  },
+  "healthy_changes": 162,
+  "false_alarms": 0,
+  "explicit_failures": 6,
+  "s3_caught_without_settle": 0,
+  "median_ms_per_change": 151.8,
+  "params": {
+    "pairs": 20,
+    "changes": 200,
+    "fault_rates": {
+      "S1": 0.08,
+      "S2": 0.08,
+      "S3": 0.08,
+      "S6": 0.08,
+      "S5": 0.05,
+      "upgrade_fail": 0.15,
+      "rollback_silent": 0.5
+    },
+    "sync_delay_s": 0.05,
+    "settle_s": 0.25
+  }
+}

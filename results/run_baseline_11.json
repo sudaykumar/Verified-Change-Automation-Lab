@@ -1,0 +1,51 @@
+{
+  "process": "baseline",
+  "seed": 11,
+  "log": {
+    "S1": {
+      "injected": 4,
+      "detected": 0
+    },
+    "S2": {
+      "injected": 4,
+      "detected": 0
+    },
+    "S3": {
+      "injected": 5,
+      "detected": 0
+    },
+    "S4": {
+      "injected": 3,
+      "detected": 0
+    },
+    "S5": {
+      "injected": 12,
+      "detected": 0
+    },
+    "S6": {
+      "injected": 3,
+      "detected": 0
+    }
+  },
+  "outcomes": {},
+  "healthy_changes": 0,
+  "false_alarms": 0,
+  "explicit_failures": 1,
+  "s3_caught_without_settle": 0,
+  "median_ms_per_change": null,
+  "params": {
+    "pairs": 20,
+    "changes": 200,
+    "fault_rates": {
+      "S1": 0.08,
+      "S2": 0.08,
+      "S3": 0.08,
+      "S6": 0.08,
+      "S5": 0.05,
+      "upgrade_fail": 0.15,
+      "rollback_silent": 0.5
+    },
+    "sync_delay_s": 0.05,
+    "settle_s": 0.25
+  }
+}

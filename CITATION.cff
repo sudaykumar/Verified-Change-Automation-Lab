@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated paper and this repository."
+title: "Verified Change Automation Lab"
+type: software
+authors:
+  - family-names: Soma
+    given-names: "Uday Kumar"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/sudaykumar/Verified-Change-Automation-Lab"
+license: MIT
+version: "1.0.0"
+date-released: "2027-01-01"
+keywords: [network-automation, change-verification, rollback, devops, sre]
+preferred-citation:
+  type: article
+  title: "Reported Versus Verified: An Outcome-Verification Model for Network Change Automation"
+  authors:
+    - family-names: Soma
+      given-names: "Uday Kumar"
+  year: 2027
+  notes: "Preprint"
